@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T07:55:40Z",
+  "generated_at": "2026-12-04T20:45:52Z",
   "uah_to_rub_rate": 1.826794,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 30168,
+  "count": 30173,
   "games": [
     {
       "id": 313870,
@@ -6662,6 +6662,21 @@
       "is_free": false
     },
     {
+      "id": 4018610,
+      "title": "A Game About Digging A Hole™ Together",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018610/5cdba8a2426b6ec9a84c834deeda41a59f2f1895/header.jpg?t=1796392573",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 783,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 4806800,
       "title": "A Game About Leading A Crowds",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806800/5c9d9db1ade23f51208a4d556770ecb8962b4b3a/header.jpg?t=1783625978",
@@ -12805,23 +12820,6 @@
       "is_free": false
     },
     {
-      "id": 2786120,
-      "title": "Abyss",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2786120/capsule_616x353.jpg",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Экшен-адвенчуры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 642,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 2493960,
       "title": "Abyss",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2493960/capsule_616x353.jpg",
@@ -12834,6 +12832,23 @@
         "PC"
       ],
       "price_rub": 1496,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 2786120,
+      "title": "Abyss",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2786120/capsule_616x353.jpg",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Экшен-адвенчуры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 642,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -15494,22 +15509,6 @@
       "is_free": false
     },
     {
-      "id": 1977250,
-      "title": "Aery - Last Day of Earth",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1977250/capsule_616x353.jpg",
-      "genres": [
-        "Технические симуляторы",
-        "Казуальные игры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 656,
-      "original_price_rub": 814,
-      "discount_percent": 50,
-      "is_free": false
-    },
-    {
       "id": "ns70010000053927",
       "title": "Aery - Last Day of Earth",
       "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/a/aery-last-day-of-earth-switch/hero",
@@ -15525,6 +15524,22 @@
       "price_rub": 1299,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1977250,
+      "title": "Aery - Last Day of Earth",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1977250/capsule_616x353.jpg",
+      "genres": [
+        "Технические симуляторы",
+        "Казуальные игры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 656,
+      "original_price_rub": 814,
+      "discount_percent": 50,
       "is_free": false
     },
     {
@@ -27084,6 +27099,24 @@
       "is_free": false
     },
     {
+      "id": "ns70010000037670",
+      "title": "Anuchard",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/a/anuchard-switch/hero",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Файтинги",
+        "Головоломки"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1699,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1386620,
       "title": "Anuchard",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1386620/capsule_616x353.jpg",
@@ -27098,24 +27131,6 @@
         "PC"
       ],
       "price_rub": 716,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000037670",
-      "title": "Anuchard",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/a/anuchard-switch/hero",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Файтинги",
-        "Головоломки"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1699,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -27766,22 +27781,6 @@
       "is_free": false
     },
     {
-      "id": 457860,
-      "title": "Apollo 11 VR",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/457860/capsule_616x353.jpg",
-      "genres": [
-        "Технические симуляторы",
-        "Приключения"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 819,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1120410,
       "title": "Apollo 11 VR",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1120410/capsule_616x353.jpg",
@@ -27796,6 +27795,22 @@
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": true
+    },
+    {
+      "id": 457860,
+      "title": "Apollo 11 VR",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/457860/capsule_616x353.jpg",
+      "genres": [
+        "Технические симуляторы",
+        "Приключения"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 819,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
     },
     {
       "id": 2187220,
@@ -36169,23 +36184,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000038761",
-      "title": "Autonauts",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/a/autonauts-switch/hero",
-      "genres": [
-        "Strategy",
-        "Education",
-        "Технические симуляторы"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 979120,
       "title": "Autonauts",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/979120/capsule_616x353.jpg",
@@ -36199,6 +36197,23 @@
         "PC"
       ],
       "price_rub": 1237,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000038761",
+      "title": "Autonauts",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/a/autonauts-switch/hero",
+      "genres": [
+        "Strategy",
+        "Education",
+        "Технические симуляторы"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -37432,22 +37447,6 @@
       "is_free": false
     },
     {
-      "id": 2072040,
-      "title": "Azrael",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2072040/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Головоломки"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 548,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1889190,
       "title": "Azrael",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1889190/capsule_616x353.jpg",
@@ -37463,6 +37462,22 @@
         "PC"
       ],
       "price_rub": 575,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 2072040,
+      "title": "Azrael",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2072040/capsule_616x353.jpg",
+      "genres": [
+        "Приключения",
+        "Головоломки"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 548,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -44222,26 +44237,6 @@
       "is_free": false
     },
     {
-      "id": 35140,
-      "title": "Batman: Arkham Asylum Game of the Year Edition",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/35140/capsule_616x353.jpg",
-      "genres": [
-        "Экшен",
-        "Стелс-экшен",
-        "Приключения",
-        "Песочницы (Sandbox)",
-        "Beat 'em up",
-        "Экшен-адвенчуры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1034,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 35010,
       "title": "Batman: Arkham Asylum Game of the Year Edition",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35140/header.jpg?t=1745966724",
@@ -44257,6 +44252,26 @@
         "PC"
       ],
       "price_rub": 1027,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 35140,
+      "title": "Batman: Arkham Asylum Game of the Year Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/35140/capsule_616x353.jpg",
+      "genres": [
+        "Экшен",
+        "Стелс-экшен",
+        "Приключения",
+        "Песочницы (Sandbox)",
+        "Beat 'em up",
+        "Экшен-адвенчуры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1034,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -49866,6 +49881,22 @@
       "is_free": true
     },
     {
+      "id": 684560,
+      "title": "Beyond the Wall",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/684560/capsule_616x353.jpg",
+      "genres": [
+        "Экшен",
+        "Казуальные игры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 635,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 2290010,
       "title": "Beyond the Wall",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2290010/capsule_616x353.jpg",
@@ -49879,22 +49910,6 @@
         "PC"
       ],
       "price_rub": 797,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 684560,
-      "title": "Beyond the Wall",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/684560/capsule_616x353.jpg",
-      "genres": [
-        "Экшен",
-        "Казуальные игры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 635,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -66402,6 +66417,21 @@
       "is_free": true
     },
     {
+      "id": "ns70010000032650",
+      "title": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/c/chrono-cross-the-radical-dreamers-edition-switch/hero",
+      "genres": [
+        "Role-Playing"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1133760,
       "title": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1133760/capsule_616x353.jpg",
@@ -66416,21 +66446,6 @@
       "price_rub": 801,
       "original_price_rub": 1252,
       "discount_percent": 60,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000032650",
-      "title": "CHRONO CROSS: THE RADICAL DREAMERS EDITION",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/c/chrono-cross-the-radical-dreamers-edition-switch/hero",
-      "genres": [
-        "Role-Playing"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
-      "original_price_rub": null,
-      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -74495,6 +74510,23 @@
       "is_free": false
     },
     {
+      "id": "ns70010000037538",
+      "title": "Catie in MeowmeowLand",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/c/catie-in-meowmeowland-switch/hero",
+      "genres": [
+        "Приключения",
+        "Головоломки",
+        "Other"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1699,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1417890,
       "title": "Catie in MeowmeowLand",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1417890/capsule_616x353.jpg",
@@ -74508,23 +74540,6 @@
         "PC"
       ],
       "price_rub": 947,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000037538",
-      "title": "Catie in MeowmeowLand",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/c/catie-in-meowmeowland-switch/hero",
-      "genres": [
-        "Приключения",
-        "Головоломки",
-        "Other"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1699,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -76214,25 +76229,6 @@
       "is_free": true
     },
     {
-      "id": 1230410,
-      "title": "Chaos",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1230410/capsule_616x353.jpg",
-      "genres": [
-        "Экшен",
-        "Шутеры от первого лица (FPS)",
-        "Казуальные игры",
-        "Платформеры",
-        "Психологические хорроры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 0,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": true
-    },
-    {
       "id": 1351710,
       "title": "Chaos",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1351710/capsule_616x353.jpg",
@@ -76250,6 +76246,25 @@
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
+    },
+    {
+      "id": 1230410,
+      "title": "Chaos",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1230410/capsule_616x353.jpg",
+      "genres": [
+        "Экшен",
+        "Шутеры от первого лица (FPS)",
+        "Казуальные игры",
+        "Платформеры",
+        "Психологические хорроры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 0,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": true
     },
     {
       "id": 2695400,
@@ -81972,22 +81987,6 @@
       "is_free": false
     },
     {
-      "id": 34450,
-      "title": "Civilization IV®: Warlords",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3990/header.jpg?t=1573064463",
-      "genres": [
-        "Глобальные стратегии (4X)",
-        "Пошаговые стратегии (TBS)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 625,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 3990,
       "title": "Civilization IV®: Warlords",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3990/header.jpg?t=1573064463",
@@ -81999,6 +81998,22 @@
         "PC"
       ],
       "price_rub": 627,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 34450,
+      "title": "Civilization IV®: Warlords",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3990/header.jpg?t=1573064463",
+      "genres": [
+        "Глобальные стратегии (4X)",
+        "Пошаговые стратегии (TBS)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 625,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -92359,7 +92374,7 @@
       "is_free": false
     },
     {
-      "id": 18450,
+      "id": 18460,
       "title": "Crazy Machines 1.5",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/18430/header.jpg?t=1447351615",
       "genres": [
@@ -92375,7 +92390,7 @@
       "is_free": false
     },
     {
-      "id": 18460,
+      "id": 18450,
       "title": "Crazy Machines 1.5",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/18430/header.jpg?t=1447351615",
       "genres": [
@@ -101566,6 +101581,22 @@
       "is_free": false
     },
     {
+      "id": "ns70010000009167",
+      "title": "DRAGON QUEST BUILDERS™ 2",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/d/dragon-quest-builders-2-switch/boxart",
+      "genres": [
+        "Экшен",
+        "Role-Playing"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 4498,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1072420,
       "title": "DRAGON QUEST BUILDERS™ 2",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1072420/capsule_616x353.jpg",
@@ -101581,22 +101612,6 @@
         "PC"
       ],
       "price_rub": 2729,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000009167",
-      "title": "DRAGON QUEST BUILDERS™ 2",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/d/dragon-quest-builders-2-switch/boxart",
-      "genres": [
-        "Экшен",
-        "Role-Playing"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 4498,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -117920,6 +117935,21 @@
       "is_free": true
     },
     {
+      "id": 5275590,
+      "title": "Dirt Town",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1348,
+      "original_price_rub": 1560,
+      "discount_percent": 20,
+      "is_free": false
+    },
+    {
       "id": 333930,
       "title": "Dirty Bomb®",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/333930/capsule_616x353.jpg",
@@ -121502,23 +121532,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000019795",
-      "title": "Don't Starve Together",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/d/dont-starve-together-switch/hero",
-      "genres": [
-        "Приключения",
-        "Multiplayer",
-        "Indie"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1699,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 322330,
       "title": "Don't Starve Together",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/capsule_616x353.jpg",
@@ -121534,6 +121547,23 @@
         "PC"
       ],
       "price_rub": 933,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000019795",
+      "title": "Don't Starve Together",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/d/dont-starve-together-switch/hero",
+      "genres": [
+        "Приключения",
+        "Multiplayer",
+        "Indie"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1699,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -129388,6 +129418,21 @@
       "is_free": true
     },
     {
+      "id": 3788110,
+      "title": "DungeonBox",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796411249",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1454,
+      "original_price_rub": 1560,
+      "discount_percent": 10,
+      "is_free": false
+    },
+    {
       "id": 1146230,
       "title": "DungeonTop",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1146230/capsule_616x353.jpg",
@@ -133735,6 +133780,24 @@
       "is_free": true
     },
     {
+      "id": 1775220,
+      "title": "Echoes",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1775220/capsule_616x353.jpg",
+      "genres": [
+        "Приключения",
+        "Интерактивное кино",
+        "Визуальные новеллы",
+        "Психологические хорроры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 541,
+      "original_price_rub": 923,
+      "discount_percent": 90,
+      "is_free": false
+    },
+    {
       "id": 2978820,
       "title": "Echoes",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2978820/capsule_616x353.jpg",
@@ -133751,24 +133814,6 @@
       "price_rub": 732,
       "original_price_rub": null,
       "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 1775220,
-      "title": "Echoes",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1775220/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Интерактивное кино",
-        "Визуальные новеллы",
-        "Психологические хорроры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 541,
-      "original_price_rub": 923,
-      "discount_percent": 90,
       "is_free": false
     },
     {
@@ -141221,21 +141266,6 @@
       "is_free": false
     },
     {
-      "id": 4705520,
-      "title": "Escape This",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705520/b44bc02988b84e90848fcc475530c6b6ee4ac228/header.jpg?t=1783719138",
-      "genres": [
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 736,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 467370,
       "title": "Escape This",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/467370/capsule_616x353.jpg",
@@ -141250,6 +141280,21 @@
         "PC"
       ],
       "price_rub": 738,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 4705520,
+      "title": "Escape This",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705520/b44bc02988b84e90848fcc475530c6b6ee4ac228/header.jpg?t=1783719138",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 736,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -142524,26 +142569,6 @@
       "is_free": false
     },
     {
-      "id": 1049590,
-      "title": "Eternal Return",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1049590/capsule_616x353.jpg",
-      "genres": [
-        "MOBA",
-        "Выживание (Survival)",
-        "Экшен",
-        "Тактические шутеры",
-        "MMORPG",
-        "Квесты (Point-and-Click)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 0,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": true
-    },
-    {
       "id": 528010,
       "title": "Eternal Return",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/528010/capsule_616x353.jpg",
@@ -142562,6 +142587,26 @@
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
+    },
+    {
+      "id": 1049590,
+      "title": "Eternal Return",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1049590/capsule_616x353.jpg",
+      "genres": [
+        "MOBA",
+        "Выживание (Survival)",
+        "Экшен",
+        "Тактические шутеры",
+        "MMORPG",
+        "Квесты (Point-and-Click)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 0,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": true
     },
     {
       "id": 1979850,
@@ -143685,21 +143730,6 @@
       "is_free": false
     },
     {
-      "id": 4542060,
-      "title": "Evergarden",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542060/5ad39667c6688095d06011b02ca06443a064d2b6/header.jpg?t=1783648807",
-      "genres": [
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 694,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 576500,
       "title": "Evergarden",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/576500/capsule_616x353.jpg",
@@ -143712,6 +143742,21 @@
         "PC"
       ],
       "price_rub": 907,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 4542060,
+      "title": "Evergarden",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542060/5ad39667c6688095d06011b02ca06443a064d2b6/header.jpg?t=1783648807",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 694,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -157988,23 +158033,6 @@
       "is_free": true
     },
     {
-      "id": 961620,
-      "title": "Flashback",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/961620/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Экшен",
-        "Платформеры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 810,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 245730,
       "title": "Flashback",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/245730/capsule_616x353.jpg",
@@ -158033,6 +158061,23 @@
         "PC"
       ],
       "price_rub": 549,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 961620,
+      "title": "Flashback",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/961620/capsule_616x353.jpg",
+      "genres": [
+        "Приключения",
+        "Экшен",
+        "Платформеры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 810,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -175485,6 +175530,22 @@
       "is_free": true
     },
     {
+      "id": "ns70010000047761",
+      "title": "Glitchhikers: The Spaces Between",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/g/glitchhikers-the-spaces-between-switch/hero",
+      "genres": [
+        "Приключения",
+        "Lifestyle"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1279,
+      "original_price_rub": 1539,
+      "discount_percent": 25,
+      "is_free": false
+    },
+    {
       "id": 1449230,
       "title": "Glitchhikers: The Spaces Between",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1449230/capsule_616x353.jpg",
@@ -175500,22 +175561,6 @@
       "price_rub": 689,
       "original_price_rub": 1045,
       "discount_percent": 65,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000047761",
-      "title": "Glitchhikers: The Spaces Between",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/g/glitchhikers-the-spaces-between-switch/hero",
-      "genres": [
-        "Приключения",
-        "Lifestyle"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1279,
-      "original_price_rub": 1539,
-      "discount_percent": 25,
       "is_free": false
     },
     {
@@ -180449,22 +180494,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000052492",
-      "title": "Gravitar: Recharged",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/g/gravitar-recharged-switch/hero",
-      "genres": [
-        "Аркадные гонки",
-        "Экшен"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1299,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1905430,
       "title": "Gravitar: Recharged",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1905430/capsule_616x353.jpg",
@@ -180478,6 +180507,22 @@
       "price_rub": 578,
       "original_price_rub": 814,
       "discount_percent": 75,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000052492",
+      "title": "Gravitar: Recharged",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/g/gravitar-recharged-switch/hero",
+      "genres": [
+        "Аркадные гонки",
+        "Экшен"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1299,
+      "original_price_rub": null,
+      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -183291,6 +183336,21 @@
       "is_free": false
     },
     {
+      "id": 317820,
+      "title": "Guild of Dungeoneering Ultimate Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/317820/capsule_616x353.jpg",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1066,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": "ns70010000047001",
       "title": "Guild of Dungeoneering Ultimate Edition",
       "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/g/guild-of-dungeoneering-ultimate-edition-switch/hero",
@@ -183303,21 +183363,6 @@
         "Nintendo Switch"
       ],
       "price_rub": 2099,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 317820,
-      "title": "Guild of Dungeoneering Ultimate Edition",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/317820/capsule_616x353.jpg",
-      "genres": [
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1066,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -185266,24 +185311,6 @@
       "is_free": true
     },
     {
-      "id": 1201370,
-      "title": "HAMMY",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1201370/capsule_616x353.jpg",
-      "genres": [
-        "Казуальные игры",
-        "Технические симуляторы",
-        "Песочницы (Sandbox)",
-        "Выживание (Survival)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 606,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 817120,
       "title": "HAMMY",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/817120/capsule_616x353.jpg",
@@ -185297,6 +185324,24 @@
         "PC"
       ],
       "price_rub": 550,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1201370,
+      "title": "HAMMY",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1201370/capsule_616x353.jpg",
+      "genres": [
+        "Казуальные игры",
+        "Технические симуляторы",
+        "Песочницы (Sandbox)",
+        "Выживание (Survival)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 606,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -188469,6 +188514,23 @@
       "is_free": false
     },
     {
+      "id": "ns70010000045023",
+      "title": "Happy's Humble Burger Farm",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/h/happys-humble-burger-farm-switch/hero",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Технические симуляторы"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1433340,
       "title": "Happy's Humble Burger Farm",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1433340/capsule_616x353.jpg",
@@ -188486,23 +188548,6 @@
       "price_rub": 651,
       "original_price_rub": 1253,
       "discount_percent": 80,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000045023",
-      "title": "Happy's Humble Burger Farm",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/h/happys-humble-burger-farm-switch/hero",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Технические симуляторы"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
-      "original_price_rub": null,
-      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -204645,6 +204690,22 @@
       "is_free": true
     },
     {
+      "id": 15280,
+      "title": "IL-2 Sturmovik: 1946",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15320/d2b2eabc7b9612dad560e60d009f7f0dd7c44fc1/header.jpg?t=1773655945",
+      "genres": [
+        "Технические симуляторы",
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 937,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 15320,
       "title": "IL-2 Sturmovik: 1946",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15320/d2b2eabc7b9612dad560e60d009f7f0dd7c44fc1/header.jpg?t=1773655945",
@@ -204657,22 +204718,6 @@
         "PC"
       ],
       "price_rub": 936,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 15280,
-      "title": "IL-2 Sturmovik: 1946",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15320/d2b2eabc7b9612dad560e60d009f7f0dd7c44fc1/header.jpg?t=1773655945",
-      "genres": [
-        "Технические симуляторы",
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 937,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -206743,23 +206788,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000043275",
-      "title": "Ikai",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/i/ikai-switch/hero",
-      "genres": [
-        "Приключения",
-        "Головоломки",
-        "Other"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1699,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1315210,
       "title": "Ikai",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1315210/capsule_616x353.jpg",
@@ -206775,6 +206803,23 @@
         "PC"
       ],
       "price_rub": 918,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000043275",
+      "title": "Ikai",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/i/ikai-switch/hero",
+      "genres": [
+        "Приключения",
+        "Головоломки",
+        "Other"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1699,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -220049,22 +220094,6 @@
       "is_free": false
     },
     {
-      "id": 749880,
-      "title": "Just Jump",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/749880/capsule_616x353.jpg",
-      "genres": [
-        "Экшен",
-        "Казуальные игры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 539,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 2056800,
       "title": "Just Jump",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2056800/capsule_616x353.jpg",
@@ -220078,6 +220107,22 @@
         "PC"
       ],
       "price_rub": 744,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 749880,
+      "title": "Just Jump",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/749880/capsule_616x353.jpg",
+      "genres": [
+        "Экшен",
+        "Казуальные игры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 539,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -223875,25 +223920,6 @@
       "is_free": true
     },
     {
-      "id": 382300,
-      "title": "Kidnapped",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/382300/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Экшен",
-        "Психологические хорроры",
-        "Шутеры от первого лица (FPS)",
-        "Хорроры на выживание (Survival Horror)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 608,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 2907630,
       "title": "Kidnapped",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2907630/capsule_616x353.jpg",
@@ -223908,6 +223934,25 @@
         "PC"
       ],
       "price_rub": 777,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 382300,
+      "title": "Kidnapped",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/382300/capsule_616x353.jpg",
+      "genres": [
+        "Приключения",
+        "Экшен",
+        "Психологические хорроры",
+        "Шутеры от первого лица (FPS)",
+        "Хорроры на выживание (Survival Horror)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 608,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -232501,6 +232546,22 @@
       "is_free": false
     },
     {
+      "id": "ns70010000049060",
+      "title": "Lamplight City",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/l/lamplight-city-switch/hero",
+      "genres": [
+        "Приключения",
+        "Головоломки"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 1699,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 761460,
       "title": "Lamplight City",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/761460/capsule_616x353.jpg",
@@ -232513,22 +232574,6 @@
         "PC"
       ],
       "price_rub": 1086,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000049060",
-      "title": "Lamplight City",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/l/lamplight-city-switch/hero",
-      "genres": [
-        "Приключения",
-        "Головоломки"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 1699,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -233526,6 +233571,21 @@
       "is_free": false
     },
     {
+      "id": 765620,
+      "title": "Last Hope",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/765620/capsule_616x353.jpg",
+      "genres": [
+        "Казуальные игры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 574,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1443950,
       "title": "Last Hope",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1443950/capsule_616x353.jpg",
@@ -233542,21 +233602,6 @@
       "price_rub": 524,
       "original_price_rub": 548,
       "discount_percent": 50,
-      "is_free": false
-    },
-    {
-      "id": 765620,
-      "title": "Last Hope",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/765620/capsule_616x353.jpg",
-      "genres": [
-        "Казуальные игры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 574,
-      "original_price_rub": null,
-      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -241071,22 +241116,6 @@
       "is_free": false
     },
     {
-      "id": 1258590,
-      "title": "Locked Up",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1258590/capsule_616x353.jpg",
-      "genres": [
-        "Психологические хорроры",
-        "Шутеры от первого лица (FPS)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 897,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1925310,
       "title": "Locked Up",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1925310/capsule_616x353.jpg",
@@ -241100,6 +241129,22 @@
         "PC"
       ],
       "price_rub": 636,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1258590,
+      "title": "Locked Up",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1258590/capsule_616x353.jpg",
+      "genres": [
+        "Психологические хорроры",
+        "Шутеры от первого лица (FPS)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 897,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -246099,6 +246144,22 @@
       "is_free": false
     },
     {
+      "id": 976900,
+      "title": "Lumberhill",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/976900/capsule_616x353.jpg",
+      "genres": [
+        "Технические симуляторы",
+        "Казуальные игры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 615,
+      "original_price_rub": 1076,
+      "discount_percent": 80,
+      "is_free": false
+    },
+    {
       "id": "ns70010000043546",
       "title": "Lumberhill",
       "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/l/lumberhill-switch/hero",
@@ -246114,22 +246175,6 @@
       "price_rub": 1259,
       "original_price_rub": 1699,
       "discount_percent": 37,
-      "is_free": false
-    },
-    {
-      "id": 976900,
-      "title": "Lumberhill",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/976900/capsule_616x353.jpg",
-      "genres": [
-        "Технические симуляторы",
-        "Казуальные игры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 615,
-      "original_price_rub": 1076,
-      "discount_percent": 80,
       "is_free": false
     },
     {
@@ -252170,7 +252215,7 @@
       "is_free": false
     },
     {
-      "id": 38010,
+      "id": 38000,
       "title": "Mahjong Quest Collection",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38000/header.jpg?t=1696534230",
       "genres": [
@@ -252186,7 +252231,7 @@
       "is_free": false
     },
     {
-      "id": 38000,
+      "id": 38010,
       "title": "Mahjong Quest Collection",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38000/header.jpg?t=1696534230",
       "genres": [
@@ -254638,6 +254683,21 @@
       "is_free": false
     },
     {
+      "id": "ns70010000049822",
+      "title": "Marco & The Galaxy Dragon",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/m/marco-and-the-galaxy-dragon-switch/hero",
+      "genres": [
+        "Приключения"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1202540,
       "title": "Marco & The Galaxy Dragon",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1202540/capsule_616x353.jpg",
@@ -254653,21 +254713,6 @@
       "price_rub": 656,
       "original_price_rub": 1281,
       "discount_percent": 80,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000049822",
-      "title": "Marco & The Galaxy Dragon",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/m/marco-and-the-galaxy-dragon-switch/hero",
-      "genres": [
-        "Приключения"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
-      "original_price_rub": null,
-      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -258468,9 +258513,9 @@
       "is_free": false
     },
     {
-      "id": 47790,
+      "id": 47830,
       "title": "Medal of Honor™",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/47790/capsule_616x353.jpg",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/header.jpg?t=1777494872",
       "genres": [
         "Шутеры от первого лица (FPS)",
         "Экшен",
@@ -258486,9 +258531,9 @@
       "is_free": false
     },
     {
-      "id": 47830,
+      "id": 47790,
       "title": "Medal of Honor™",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/header.jpg?t=1777494872",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/47790/capsule_616x353.jpg",
       "genres": [
         "Шутеры от первого лица (FPS)",
         "Экшен",
@@ -267674,24 +267719,6 @@
       "is_free": true
     },
     {
-      "id": 1542390,
-      "title": "Monolith",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1542390/capsule_616x353.jpg",
-      "genres": [
-        "Квесты (Point-and-Click)",
-        "Приключения",
-        "Интерактивное кино",
-        "Головоломки"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1080,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1464840,
       "title": "Monolith",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1464840/capsule_616x353.jpg",
@@ -267707,6 +267734,24 @@
         "PC"
       ],
       "price_rub": 688,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1542390,
+      "title": "Monolith",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1542390/capsule_616x353.jpg",
+      "genres": [
+        "Квесты (Point-and-Click)",
+        "Приключения",
+        "Интерактивное кино",
+        "Головоломки"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1080,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -281881,23 +281926,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000037795",
-      "title": "Neon White",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/n/neon-white-switch/hero",
-      "genres": [
-        "Шутеры от первого лица (FPS)",
-        "Экшен",
-        "Приключения"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2299,
-      "original_price_rub": 2498,
-      "discount_percent": 10,
-      "is_free": false
-    },
-    {
       "id": 1533420,
       "title": "Neon White",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1533420/capsule_616x353.jpg",
@@ -281913,6 +281941,23 @@
       "price_rub": 1448,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000037795",
+      "title": "Neon White",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/n/neon-white-switch/hero",
+      "genres": [
+        "Шутеры от первого лица (FPS)",
+        "Экшен",
+        "Приключения"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2299,
+      "original_price_rub": 2498,
+      "discount_percent": 10,
       "is_free": false
     },
     {
@@ -299059,23 +299104,6 @@
       "is_free": false
     },
     {
-      "id": 728880,
-      "title": "Overcooked! 2",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/728880/capsule_616x353.jpg",
-      "genres": [
-        "Казуальные игры",
-        "Экшен",
-        "Технические симуляторы"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1302,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": "ns70010000003402",
       "title": "Overcooked! 2",
       "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/o/overcooked-2-switch/boxart",
@@ -299091,6 +299119,23 @@
       "price_rub": 999,
       "original_price_rub": 2498,
       "discount_percent": 75,
+      "is_free": false
+    },
+    {
+      "id": 728880,
+      "title": "Overcooked! 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/728880/capsule_616x353.jpg",
+      "genres": [
+        "Казуальные игры",
+        "Экшен",
+        "Технические симуляторы"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1302,
+      "original_price_rub": null,
+      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -304600,23 +304645,6 @@
       "is_free": true
     },
     {
-      "id": 1920320,
-      "title": "Parasite",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1920320/capsule_616x353.jpg",
-      "genres": [
-        "Песочницы (Sandbox)",
-        "Хорроры на выживание (Survival Horror)",
-        "Психологические хорроры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 925,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 434270,
       "title": "Parasite",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/434270/capsule_616x353.jpg",
@@ -304629,6 +304657,23 @@
         "PC"
       ],
       "price_rub": 692,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1920320,
+      "title": "Parasite",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1920320/capsule_616x353.jpg",
+      "genres": [
+        "Песочницы (Sandbox)",
+        "Хорроры на выживание (Survival Horror)",
+        "Психологические хорроры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 925,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -304862,23 +304907,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000037224",
-      "title": "Parkasaurus",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/p/parkasaurus-switch/hero",
-      "genres": [
-        "Технические симуляторы",
-        "Strategy",
-        "Indie"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2498,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 591460,
       "title": "Parkasaurus",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/591460/capsule_616x353.jpg",
@@ -304894,6 +304922,23 @@
         "PC"
       ],
       "price_rub": 1444,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000037224",
+      "title": "Parkasaurus",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/p/parkasaurus-switch/hero",
+      "genres": [
+        "Технические симуляторы",
+        "Strategy",
+        "Indie"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2498,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -308016,6 +308061,21 @@
       "is_free": false
     },
     {
+      "id": 1109410,
+      "title": "Perspective",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1109410/capsule_616x353.jpg",
+      "genres": [
+        "Головоломки"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 0,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": true
+    },
+    {
       "id": 1614680,
       "title": "Perspective",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1614680/capsule_616x353.jpg",
@@ -308030,21 +308090,6 @@
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
-    },
-    {
-      "id": 1109410,
-      "title": "Perspective",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1109410/capsule_616x353.jpg",
-      "genres": [
-        "Головоломки"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 0,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": true
     },
     {
       "id": 601990,
@@ -324578,6 +324623,21 @@
       "is_free": false
     },
     {
+      "id": "ns70010000000113",
+      "title": "Puyo Puyo™Tetris®",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/p/puyo-puyo-tetris-switch/boxart",
+      "genres": [
+        "Головоломки"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 546050,
       "title": "Puyo Puyo™Tetris®",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/546050/capsule_616x353.jpg",
@@ -324592,21 +324652,6 @@
         "PC"
       ],
       "price_rub": 1023,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000000113",
-      "title": "Puyo Puyo™Tetris®",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/p/puyo-puyo-tetris-switch/boxart",
-      "genres": [
-        "Головоломки"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -329479,6 +329524,23 @@
       "is_free": false
     },
     {
+      "id": 393610,
+      "title": "ROOT",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/393610/capsule_616x353.jpg",
+      "genres": [
+        "Экшен",
+        "Стелс-экшен",
+        "Шутеры от первого лица (FPS)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 733,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 2183360,
       "title": "ROOT",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2183360/capsule_616x353.jpg",
@@ -329494,23 +329556,6 @@
         "PC"
       ],
       "price_rub": 1307,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 393610,
-      "title": "ROOT",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/393610/capsule_616x353.jpg",
-      "genres": [
-        "Экшен",
-        "Стелс-экшен",
-        "Шутеры от первого лица (FPS)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 733,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -342377,24 +342422,6 @@
       "is_free": false
     },
     {
-      "id": 418500,
-      "title": "Rising Storm 2: Vietnam",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418500/capsule_616x353.jpg",
-      "genres": [
-        "Шутеры от первого лица (FPS)",
-        "Тактические шутеры",
-        "Экшен",
-        "Технические симуляторы"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1140,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 418460,
       "title": "Rising Storm 2: Vietnam",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418460/capsule_616x353.jpg",
@@ -342410,6 +342437,24 @@
         "PC"
       ],
       "price_rub": 1130,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 418500,
+      "title": "Rising Storm 2: Vietnam",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418500/capsule_616x353.jpg",
+      "genres": [
+        "Шутеры от первого лица (FPS)",
+        "Тактические шутеры",
+        "Экшен",
+        "Технические симуляторы"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1140,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -345827,6 +345872,24 @@
       "is_free": false
     },
     {
+      "id": 3058820,
+      "title": "Roll of Fate",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3058820/capsule_616x353.jpg",
+      "genres": [
+        "Казуальные игры",
+        "Пошаговые стратегии (TBS)",
+        "Шутеры от первого лица (FPS)",
+        "Психологические хорроры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 733,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 2860330,
       "title": "Roll of Fate",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2860330/capsule_616x353.jpg",
@@ -345841,24 +345904,6 @@
         "PC"
       ],
       "price_rub": 685,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 3058820,
-      "title": "Roll of Fate",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3058820/capsule_616x353.jpg",
-      "genres": [
-        "Казуальные игры",
-        "Пошаговые стратегии (TBS)",
-        "Шутеры от первого лица (FPS)",
-        "Психологические хорроры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 733,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -347131,6 +347176,22 @@
       "is_free": false
     },
     {
+      "id": "ns70010000050852",
+      "title": "Rotund Rebound",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/r/rotund-rebound-switch/hero",
+      "genres": [
+        "Платформеры",
+        "Приключения"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1000750,
       "title": "Rotund Rebound",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1000750/capsule_616x353.jpg",
@@ -347143,22 +347204,6 @@
         "PC"
       ],
       "price_rub": 1001,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000050852",
-      "title": "Rotund Rebound",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/r/rotund-rebound-switch/hero",
-      "genres": [
-        "Платформеры",
-        "Приключения"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -355526,21 +355571,6 @@
       "is_free": true
     },
     {
-      "id": 636230,
-      "title": "Safe House",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/636230/capsule_616x353.jpg",
-      "genres": [
-        "Приключения"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 814,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 2707580,
       "title": "Safe House",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2707580/capsule_616x353.jpg",
@@ -355551,6 +355581,21 @@
         "PC"
       ],
       "price_rub": 680,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 636230,
+      "title": "Safe House",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/636230/capsule_616x353.jpg",
+      "genres": [
+        "Приключения"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 814,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -365061,6 +365106,22 @@
       "is_free": false
     },
     {
+      "id": "ns70010000042274",
+      "title": "Shadowrun: Dragonfall - Director's Cut",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/s/shadowrun-dragonfall-directors-cut-switch/hero",
+      "genres": [
+        "Приключения",
+        "Role-Playing"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 300550,
       "title": "Shadowrun: Dragonfall - Director's Cut",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/300550/capsule_616x353.jpg",
@@ -365079,17 +365140,19 @@
       "is_free": false
     },
     {
-      "id": "ns70010000042274",
-      "title": "Shadowrun: Dragonfall - Director's Cut",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/s/shadowrun-dragonfall-directors-cut-switch/hero",
+      "id": 346940,
+      "title": "Shadowrun: Hong Kong - Extended Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/346940/capsule_616x353.jpg",
       "genres": [
         "Приключения",
-        "Role-Playing"
+        "Классические ролевые игры (CRPG)",
+        "Тактические шутеры",
+        "Экшен"
       ],
       "platforms": [
-        "Nintendo Switch"
+        "PC"
       ],
-      "price_rub": 2099,
+      "price_rub": 1450,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -365106,24 +365169,6 @@
         "Nintendo Switch"
       ],
       "price_rub": 2099,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 346940,
-      "title": "Shadowrun: Hong Kong - Extended Edition",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/346940/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Классические ролевые игры (CRPG)",
-        "Тактические шутеры",
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1450,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -369268,22 +369313,6 @@
       "is_free": false
     },
     {
-      "id": 1309,
-      "title": "SiN Episodes: Emergence",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300/header.jpg?t=1765989543",
-      "genres": [
-        "Экшен",
-        "Шутеры от первого лица (FPS)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 805,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1300,
       "title": "SiN Episodes: Emergence",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300/header.jpg?t=1765989543",
@@ -369296,6 +369325,22 @@
         "PC"
       ],
       "price_rub": 808,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1309,
+      "title": "SiN Episodes: Emergence",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300/header.jpg?t=1765989543",
+      "genres": [
+        "Экшен",
+        "Шутеры от первого лица (FPS)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 805,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -369421,24 +369466,6 @@
       "is_free": false
     },
     {
-      "id": 34470,
-      "title": "Sid Meier's Civilization IV: Colonization",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/16810/header.jpg?t=1573064277",
-      "genres": [
-        "Пошаговые стратегии (TBS)",
-        "Глобальные стратегии (4X)",
-        "Технические симуляторы",
-        "Экономические симуляторы"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1045,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 16810,
       "title": "Sid Meier's Civilization IV: Colonization",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/16810/header.jpg?t=1573064277",
@@ -369455,6 +369482,24 @@
       "price_rub": 626,
       "original_price_rub": 1139,
       "discount_percent": 80,
+      "is_free": false
+    },
+    {
+      "id": 34470,
+      "title": "Sid Meier's Civilization IV: Colonization",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/16810/header.jpg?t=1573064277",
+      "genres": [
+        "Пошаговые стратегии (TBS)",
+        "Глобальные стратегии (4X)",
+        "Технические симуляторы",
+        "Экономические симуляторы"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1045,
+      "original_price_rub": null,
+      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -374653,22 +374698,6 @@
       "is_free": true
     },
     {
-      "id": 1311140,
-      "title": "Slime Climb",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1311140/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Платформеры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 0,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": true
-    },
-    {
       "id": 3431030,
       "title": "Slime Climb",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431030/header.jpg?t=1737482551",
@@ -374684,6 +374713,22 @@
       "original_price_rub": 857,
       "discount_percent": 75,
       "is_free": false
+    },
+    {
+      "id": 1311140,
+      "title": "Slime Climb",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1311140/capsule_616x353.jpg",
+      "genres": [
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 0,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": true
     },
     {
       "id": 2969960,
@@ -378228,21 +378273,6 @@
       "is_free": false
     },
     {
-      "id": 539300,
-      "title": "Solitaire",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/539300/capsule_616x353.jpg",
-      "genres": [
-        "Казуальные игры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 819,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 748540,
       "title": "Solitaire",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/748540/capsule_616x353.jpg",
@@ -378256,6 +378286,21 @@
       "price_rub": 1168,
       "original_price_rub": 1456,
       "discount_percent": 30,
+      "is_free": false
+    },
+    {
+      "id": 539300,
+      "title": "Solitaire",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/539300/capsule_616x353.jpg",
+      "genres": [
+        "Казуальные игры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 819,
+      "original_price_rub": null,
+      "discount_percent": 0,
       "is_free": false
     },
     {
@@ -378523,22 +378568,6 @@
       "is_free": false
     },
     {
-      "id": 317280,
-      "title": "Solstice",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/317280/capsule_616x353.jpg",
-      "genres": [
-        "Визуальные новеллы",
-        "Интерактивное кино"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 1021,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1063870,
       "title": "Solstice",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1063870/capsule_616x353.jpg",
@@ -378550,6 +378579,22 @@
         "PC"
       ],
       "price_rub": 610,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 317280,
+      "title": "Solstice",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/317280/capsule_616x353.jpg",
+      "genres": [
+        "Визуальные новеллы",
+        "Интерактивное кино"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1021,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -379454,23 +379499,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000045649",
-      "title": "Sonic Origins",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/s/sonic-origins-switch/hero",
-      "genres": [
-        "Экшен",
-        "Платформеры",
-        "Приключения"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 3698,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1794960,
       "title": "Sonic Origins",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1794960/capsule_616x353.jpg",
@@ -379485,6 +379513,23 @@
         "PC"
       ],
       "price_rub": 2928,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000045649",
+      "title": "Sonic Origins",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/s/sonic-origins-switch/hero",
+      "genres": [
+        "Экшен",
+        "Платформеры",
+        "Приключения"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 3698,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -393801,22 +393846,6 @@
       "is_free": false
     },
     {
-      "id": 295250,
-      "title": "Stranded",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/295250/capsule_616x353.jpg",
-      "genres": [
-        "Приключения",
-        "Квесты (Point-and-Click)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 525,
-      "original_price_rub": 549,
-      "discount_percent": 50,
-      "is_free": false
-    },
-    {
       "id": 1470550,
       "title": "Stranded",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1470550/capsule_616x353.jpg",
@@ -393833,6 +393862,22 @@
       "price_rub": 549,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 295250,
+      "title": "Stranded",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/295250/capsule_616x353.jpg",
+      "genres": [
+        "Приключения",
+        "Квесты (Point-and-Click)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 525,
+      "original_price_rub": 549,
+      "discount_percent": 50,
       "is_free": false
     },
     {
@@ -396796,22 +396841,6 @@
       "is_free": false
     },
     {
-      "id": 1725640,
-      "title": "Sudocats",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1725640/capsule_616x353.jpg",
-      "genres": [
-        "Казуальные игры",
-        "Головоломки"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 592,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": "ns70010000053502",
       "title": "Sudocats",
       "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/s/sudocats-switch/hero",
@@ -396825,6 +396854,22 @@
         "Nintendo Switch"
       ],
       "price_rub": 739,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 1725640,
+      "title": "Sudocats",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1725640/capsule_616x353.jpg",
+      "genres": [
+        "Казуальные игры",
+        "Головоломки"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 592,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -401796,21 +401841,6 @@
       "is_free": false
     },
     {
-      "id": 477130,
-      "title": "Surge",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/477130/capsule_616x353.jpg",
-      "genres": [
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 0,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": true
-    },
-    {
       "id": 914600,
       "title": "Surge",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/914600/capsule_616x353.jpg",
@@ -401832,6 +401862,21 @@
       "genres": [
         "Экшен",
         "Приключения"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 0,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": true
+    },
+    {
+      "id": 477130,
+      "title": "Surge",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/477130/capsule_616x353.jpg",
+      "genres": [
+        "Экшен"
       ],
       "platforms": [
         "PC"
@@ -420550,22 +420595,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000001369",
-      "title": "The Elder Scrolls V: Skyrim",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/t/the-elder-scrolls-v-skyrim-switch/boxart",
-      "genres": [
-        "Экшен",
-        "Role-Playing"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 5297,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 72850,
       "title": "The Elder Scrolls V: Skyrim",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/72850/capsule_616x353.jpg",
@@ -420580,6 +420609,22 @@
         "PC"
       ],
       "price_rub": 1482,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000001369",
+      "title": "The Elder Scrolls V: Skyrim",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/t/the-elder-scrolls-v-skyrim-switch/boxart",
+      "genres": [
+        "Экшен",
+        "Role-Playing"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 5297,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -427576,6 +427621,24 @@
       "is_free": false
     },
     {
+      "id": 2840440,
+      "title": "The Late Arrival",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840440/header.jpg?t=1729218160",
+      "genres": [
+        "Психологические хорроры",
+        "Шутеры от первого лица (FPS)",
+        "Хорроры на выживание (Survival Horror)",
+        "Экшен-адвенчуры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 837,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 3221860,
       "title": "The Late Arrival",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3221860/header.jpg?t=1766355671",
@@ -427591,24 +427654,6 @@
         "PC"
       ],
       "price_rub": 548,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": 2840440,
-      "title": "The Late Arrival",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840440/header.jpg?t=1729218160",
-      "genres": [
-        "Психологические хорроры",
-        "Шутеры от первого лица (FPS)",
-        "Хорроры на выживание (Survival Horror)",
-        "Экшен-адвенчуры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 837,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -438295,26 +438340,6 @@
       "is_free": false
     },
     {
-      "id": 719200,
-      "title": "The Wall",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/719200/capsule_616x353.jpg",
-      "genres": [
-        "Шутеры от первого лица (FPS)",
-        "Песочницы (Sandbox)",
-        "Стратегии в реальном времени (RTS)",
-        "Экшен",
-        "Тактические шутеры",
-        "Выживание (Survival)"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 0,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": true
-    },
-    {
       "id": 3487830,
       "title": "The Wall",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3487830/header.jpg?t=1741075558",
@@ -438333,6 +438358,26 @@
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
+    },
+    {
+      "id": 719200,
+      "title": "The Wall",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/719200/capsule_616x353.jpg",
+      "genres": [
+        "Шутеры от первого лица (FPS)",
+        "Песочницы (Sandbox)",
+        "Стратегии в реальном времени (RTS)",
+        "Экшен",
+        "Тактические шутеры",
+        "Выживание (Survival)"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 0,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": true
     },
     {
       "id": 1045850,
@@ -447899,6 +447944,23 @@
       "is_free": false
     },
     {
+      "id": "ns70010000036167",
+      "title": "Tormented Souls",
+      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/t/tormented-souls-switch/hero",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Other"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 2099,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 1367590,
       "title": "Tormented Souls",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1367590/capsule_616x353.jpg",
@@ -447914,23 +447976,6 @@
         "PC"
       ],
       "price_rub": 1758,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
-      "id": "ns70010000036167",
-      "title": "Tormented Souls",
-      "cover": "https://assets.nintendo.com/image/upload/ncom/en_US/games/switch/t/tormented-souls-switch/hero",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Other"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 2099,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -454199,15 +454244,13 @@
       "is_free": false
     },
     {
-      "id": 33520,
+      "id": 33530,
       "title": "Tropico Reloaded",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/33520/capsule_616x353.jpg",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/33530/capsule_616x353.jpg",
       "genres": [
         "Технические симуляторы",
         "Градостроительные симуляторы",
-        "Песочницы (Sandbox)",
-        "Экономические симуляторы",
-        "Стратегии в реальном времени (RTS)"
+        "Песочницы (Sandbox)"
       ],
       "platforms": [
         "PC"
@@ -454218,13 +454261,15 @@
       "is_free": false
     },
     {
-      "id": 33530,
+      "id": 33520,
       "title": "Tropico Reloaded",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/33530/capsule_616x353.jpg",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/33520/capsule_616x353.jpg",
       "genres": [
         "Технические симуляторы",
         "Градостроительные симуляторы",
-        "Песочницы (Sandbox)"
+        "Песочницы (Sandbox)",
+        "Экономические симуляторы",
+        "Стратегии в реальном времени (RTS)"
       ],
       "platforms": [
         "PC"
@@ -456220,22 +456265,6 @@
       "is_free": false
     },
     {
-      "id": "ns70010000034355",
-      "title": "Two Point Campus",
-      "cover": "https://assets.nintendo.com/image/upload/E3/2021/Games/T_X1p3sZ2N8Viy/two-point-campus-switch/hero",
-      "genres": [
-        "Технические симуляторы",
-        "Strategy"
-      ],
-      "platforms": [
-        "Nintendo Switch"
-      ],
-      "price_rub": 3698,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 1649080,
       "title": "Two Point Campus",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1649080/capsule_616x353.jpg",
@@ -456251,6 +456280,22 @@
         "PC"
       ],
       "price_rub": 2345,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": "ns70010000034355",
+      "title": "Two Point Campus",
+      "cover": "https://assets.nintendo.com/image/upload/E3/2021/Games/T_X1p3sZ2N8Viy/two-point-campus-switch/hero",
+      "genres": [
+        "Технические симуляторы",
+        "Strategy"
+      ],
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "price_rub": 3698,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -491482,25 +491527,6 @@
       "is_free": false
     },
     {
-      "id": 223870,
-      "title": "Ys I & II Chronicles+",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/223870/capsule_616x353.jpg",
-      "genres": [
-        "Японские ролевые игры (JRPG)",
-        "Экшен",
-        "Приключения",
-        "Экшен-РПГ (Action-RPG)",
-        "Слэшеры"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 920,
-      "original_price_rub": null,
-      "discount_percent": 0,
-      "is_free": false
-    },
-    {
       "id": 223810,
       "title": "Ys I & II Chronicles+",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/223810/capsule_616x353.jpg",
@@ -491515,6 +491541,25 @@
         "PC"
       ],
       "price_rub": 932,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 223870,
+      "title": "Ys I & II Chronicles+",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/223870/capsule_616x353.jpg",
+      "genres": [
+        "Японские ролевые игры (JRPG)",
+        "Экшен",
+        "Приключения",
+        "Экшен-РПГ (Action-RPG)",
+        "Слэшеры"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 920,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
@@ -500065,6 +500110,21 @@
       "is_free": false
     },
     {
+      "id": 4544470,
+      "title": "veadotube",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544470/cdc6669a8dc60dd5cf9685f651ef8008a2fc95b5/header.jpg?t=1796397530",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1048,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
       "id": 796710,
       "title": "web spice",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/796710/capsule_616x353.jpg",
@@ -503692,6 +503752,21 @@
       "price_rub": 1358,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 4424750,
+      "title": "Моэка: Искушение обнажаться",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4424750/cc5744916d33d0e8b8e1045bb338031d476adfd3/header_russian.jpg?t=1796375489",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1026,
+      "original_price_rub": 1158,
+      "discount_percent": 20,
       "is_free": false
     },
     {
