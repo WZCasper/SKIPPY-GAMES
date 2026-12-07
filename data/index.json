@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T20:17:55Z",
-  "uah_to_rub_rate": 1.834959,
+  "generated_at": "2026-12-07T06:59:34Z",
+  "uah_to_rub_rate": 1.842698,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 30173,
+  "count": 30174,
   "games": [
     {
       "id": 313870,
@@ -500403,6 +500403,21 @@
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": true
+    },
+    {
+      "id": 4168190,
+      "title": "Алое Знамя: Война за Освобождение",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/a37045c875a7c0f256ec57efd8f8f8158355062f/header_russian.jpg?t=1796618468",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 942,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
     },
     {
       "id": 2901520,
