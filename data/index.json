@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T01:47:18Z",
+  "generated_at": "2026-12-08T18:07:01Z",
   "uah_to_rub_rate": 1.845177,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 30175,
+  "count": 30177,
   "games": [
     {
       "id": 313870,
@@ -55455,6 +55455,21 @@
       "price_rub": 573,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 2659460,
+      "title": "Blood of Rome",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1796723620",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 899,
+      "original_price_rub": 943,
+      "discount_percent": 10,
       "is_free": false
     },
     {
@@ -320929,6 +320944,21 @@
         "PC"
       ],
       "price_rub": 641,
+      "original_price_rub": null,
+      "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 3384600,
+      "title": "Professor Layton and the New World of Steam",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796208543",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 4558,
       "original_price_rub": null,
       "discount_percent": 0,
       "is_free": false
