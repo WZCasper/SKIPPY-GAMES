@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T06:59:34Z",
-  "uah_to_rub_rate": 1.842698,
+  "generated_at": "2026-12-08T01:47:18Z",
+  "uah_to_rub_rate": 1.845177,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 30174,
+  "count": 30175,
   "games": [
     {
       "id": 313870,
@@ -263187,6 +263187,21 @@
       "price_rub": 4498,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 2547010,
+      "title": "Mik",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2547010/capsule_616x353.jpg",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 899,
+      "original_price_rub": 943,
+      "discount_percent": 10,
       "is_free": false
     },
     {
