@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T04:02:40Z",
-  "uah_to_rub_rate": 1.825454,
+  "generated_at": "2026-12-15T01:08:06Z",
+  "uah_to_rub_rate": 1.832777,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 30189,
+  "count": 30191,
   "games": [
     {
       "id": 313870,
@@ -126830,6 +126830,21 @@
       "price_rub": 613,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 5533400,
+      "title": "Dropnauts",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797271287",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 1350,
+      "original_price_rub": 1563,
+      "discount_percent": 20,
       "is_free": false
     },
     {
@@ -388509,6 +388524,21 @@
       "price_rub": 1269,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 3585490,
+      "title": "Standard Procedures",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 896,
+      "original_price_rub": 940,
+      "discount_percent": 10,
       "is_free": false
     },
     {
