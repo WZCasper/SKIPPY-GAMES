@@ -1,0 +1,35 @@
+{
+  "id": 647810,
+  "title": "Verto Studio VR",
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/647810/capsule_616x353.jpg",
+  "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/647810?t=1613115463",
+  "description": "Verto Studio VR Update With Looking Glass Display SupportVersion 2.5 With VertoJS has been Released\nVertoJS scripting support adds programmable features running inside Verto Studio.\nThis means you can program your own 3D scripts for Verto Studio and run them in VR to do almost anything!\nThis debut release adds Scene, Camera, Model, Light, Material, Texture, Selection, Animation, VertoStudio classes to VertoJS.\nTo learn more about VertoJS, tap the VertoJS button in the main library space when launching the app. \n\nAdditionally the following changes have been made:\n• - This version can now publish scenes to Verto Studio Cloud\n\n• - Fix bugs related to Verto Studio Cloud\n\n• - Added settings option to make dismissal of modal slates more difficult when selecting outside their bounds.\n\n• - Toned down the intensity of the haptic pulse when ray-targeting objects.\n\n• - Haptic pulse (selection feedback) is now off by default.\n\n• - Other bug fixes\n\nО программеVertoStudio VR is a fully-capable 3D modeling studio designed to run entirely in VR! No mirroring or external software is required of any kind. You can use it to import FBX, OBJ, DAE (and more) directly in front of you, then configure every aspect of the visual display of these scenes directly down to the individual polygons. It also supports a full-scale desktop 3D modeling mode that can run at the same time as the VR mode!\n\nWhether you are mocking up a quick VR workflow, or designing production VR environments, this tool eliminates all of the pipeline complexity involved with getting 3D assets and content into VR quickly. Using Verto Studio, there is no more guesswork in designing for VR. By including a traditional desktop-based 3D modeling mode, artists can move into VR at their own pace, and leverage the benefits of both modes as they navigate their way into this new technology.\n\nVerto Studio VR Features \n• Create 3D scenes from scratch without the need for external computers or software. \n\n• Prefabs: Plane, Cube, Sphere, Torus, Cylinder, Sketch (draw in 3D), Terrain height map (image based), Text (supports custom ttf fonts)\n\n• Object edit mode: Rotate, Translate, Scale, Select entire objects and manipulate their transforms.\n\n• Includes real-world unit system for editing absolute position and scale of objects in meters. \n\n• Snap to grid, snap to vertex, snap to edge, snap to face\n\n• Low-Poly CSG (Union, Intersect, Subtract, Chisel)\n\n• Complete JS-powered scripting engine to extend Verto Studio with custom modeling/animation/experimental features.\n\n• Live polycount reduction (quadratic mesh simplification),\n\n• UV texcoord editing\n\n• Subdivide\n\n• Mesh smooth\n\n• Vertex weld\n\n• Grabbing objects & polygonal selections via grip buttons.\n\n• Teleport and Fly locomotion support\n\n• VR Skyboxes environments: Includes Blue sky, gray sky, light grey environments (or can be disabled).\n\n• Immersive VR (IVR) scale setting via simple control to easily dial in scale of entire scene.\n\n• Left-handed controller mode.\n\n• Multiple editable lights\n\n• Material editing: Phong, Reflective/refractive environment mapping, Bump mapping, Toon shading\n\n• Runs custom GLSL shaders created in other versions of the app\n\n• File importing: FBX, DAE, OBJ, and more\n\n• File Exporting: OBJ and vsxproj (Verto Studio)\n\n• Concurrent editing features (drop into desktop editor while in VR at the same time).\n\n• Export Verto Studio scenes to cloud drive. \n\n• Full-featured Desktop Mode allowing editing concurrent with VR viewer (two-user mode).\n\n• VR Voice Commands on Windows 10 \"Edit\", \"Select All\", \"Delete\", etc.\n\n• HoloPlay mirroring support for Looking Glass Displays\n\n• Complete file compatibility with the HoloLens, iOS, and Mac versions of Verto Studio 3D\n\n• and more!",
+  "description_short": "VertoStudio VR is a fully-capable 3D modeling studio designed to run entirely in VR! You can use it to import FBX, OBJ, DAE (and more) directly in front of you, then configure every aspect of the visual display of these scenes directly down to the individual polygons.",
+  "genres": [
+    "Экшен"
+  ],
+  "platforms": [
+    "PC"
+  ],
+  "base_price_rub": 513,
+  "markup_rub": 500,
+  "price_rub": 1013,
+  "original_price_rub": null,
+  "discount_percent": 0,
+  "is_free": false,
+  "trailer_video": null,
+  "trailer_youtube_id": "q6amkGifYos",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_d7d28ac1d8b5930f968598c40e3e280dcf6331aa.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_5c6a8e39d1fc385d1bc4472f61c527c79bef6b69.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_c5a979cdfd292c15be6ce8bbe6d5b25630ddc825.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_dffedd044d8f663429ec45f3493630ff51cf4205.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_dbf7629671eb09b020753450a5066b1f57ace141.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_e032f77b6c333a410cb28c9fc109b7843e9e82b5.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_b5744d2db31415bad9eec1d53d5d50e74e4eb522.1920x1080.jpg?t=1613115463",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/647810/ss_81d826b3ed5af2a90864e751aba5960de026b75d.1920x1080.jpg?t=1613115463"
+  ],
+  "upsells": [],
+  "source": "steam",
+  "updated_at": "2026-12-17T22:15:23Z"
+}
