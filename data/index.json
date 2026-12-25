@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T13:32:27Z",
+  "generated_at": "2026-12-25T22:52:23Z",
   "uah_to_rub_rate": 1.834372,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 30472,
+  "count": 30473,
   "games": [
     {
       "id": 313870,
@@ -528713,6 +528713,21 @@
       "price_rub": 919,
       "original_price_rub": null,
       "discount_percent": 0,
+      "is_free": false
+    },
+    {
+      "id": 5039610,
+      "title": "纸嫁衣8千子树",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039610/c5597377ba347131cbec9622dcc5ece92843f968/header.jpg?t=1798162952",
+      "genres": [
+        "Экшен"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "price_rub": 896,
+      "original_price_rub": 940,
+      "discount_percent": 10,
       "is_free": false
     },
     {
